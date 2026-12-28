@@ -1,14 +1,14 @@
 module github.com/netapp/ontap-mcp
 
-go 1.26.3
+go 1.26.12
 
 require (
-	github.com/alecthomas/kong v1.15.0
-	github.com/carlmjohnson/requests v0.25.1
+	github.com/alecthomas/kong v1.17.0
+	github.com/carlmjohnson/requests v0.26.2
 	github.com/goccy/go-yaml v1.19.2
-	github.com/golang-jwt/jwt/v5 v5.3.1
-	github.com/modelcontextprotocol/go-sdk v1.6.1
-	golang.org/x/sync v0.21.0
+	github.com/golang-jwt/jwt/v5 v5.4.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
+	golang.org/x/sync v0.25.0
 )
 
 require (
@@ -16,7 +16,8 @@ require (
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/time v0.15.0 // indirect
 )
